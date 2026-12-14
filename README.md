@@ -80,3 +80,9 @@ https://heimel.xyz/
 ## License and release boundary
 
 The public HEIMEL source and reference implementation are licensed under the **Apache License 2.0**; see [LICENSE](LICENSE). This does not grant rights to private VALO/REHT implementations or official HEIMEL certification. The immutable release tag is the stable historical reference; changes on this branch do not retroactively modify v0.2.0.
+
+### Licensing transition (14 December 2026)
+
+The owner adopts [REHT Source-Available License 1.0 (RSAL)](https://github.com/rrglab/rrglab/blob/1d969aa2bbc03157dfc23dd25b55bae88dba5468/RSAL-1.0.txt) for separately designated, rights-controlled new HEIMEL product code. Internal commercial use by up to two natural persons is free; from the third a commercial license is required. AI agents do not count. Paid offerings follow the [seven-day subscription policy](https://github.com/rrglab/rrglab/blob/main/COMMERCIAL-SUBSCRIPTION-POLICY.txt).
+
+The signed v0.2.0 payload and its Apache-2.0 verification contract remain unchanged. Existing Apache grants continue to apply. A new restricted release must explicitly identify its covered files, rights holder and release evidence; this notice alone does not relicense the signed payload or third-party code.
